@@ -21,6 +21,7 @@ MSANA-DualGuard/
 `-- results/
     |-- tabla_comparativa_5semillas.csv
     `-- exp1_comparativa_multimetrica.png
+    |-- ...
 ```
 
 ## Requisitos y ejecucion
@@ -39,11 +40,9 @@ MSANA-DualGuard/
 
 `results/tabla_comparativa_5semillas.csv` conserva los resultados por corrida para las semillas 42, 101, 202, 303 y 404: seis configuraciones bajo envenenamiento lento y tres bajo deriva benigna por semilla (45 filas). Son observaciones individuales, no una tabla agregada de media y desviacion estandar.
 
-`results/exp1_comparativa_multimetrica.png` es la figura comparativa incluida. Los dos diagramas del escenario y la arquitectura estan en `diagrams/`.
+`results/... son las figura comparativas incluida. Los dos diagramas del escenario y la arquitectura estan en `diagrams/`.
 
 ## Cita
-
-Si utilizas el marco MSANA como antecedente, cita el trabajo original:
 
 ```bibtex
 @article{yang2023msana,
