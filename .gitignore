@@ -1,0 +1,9 @@
+# Datasets originales (no publicar archivos grandes o con licencia independiente).
+Reformatted_XIIoTID.csv
+XIIoTID.csv
+
+# Entorno local y archivos generados al ejecutar el notebook.
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+resultados_ieee/
