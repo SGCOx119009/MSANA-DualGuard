@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # MSANA-DualGuard
 
 Repositorio de los materiales reproducibles del proyecto MSANA-DualGuard para la evaluacion de envenenamiento lento en flujos IIoT. El notebook fue preparado en Google Colab; el dataset se encuentra en la carpeta Data.
@@ -58,6 +57,4 @@ Si utilizas el marco MSANA como antecedente, cita el trabajo original:
   doi     = {10.1109/TII.2022.3212003}
 }
 ```
-=======
-# MSANA-DualGuard
->>>>>>> origin/main
+
